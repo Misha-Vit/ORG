@@ -117,7 +117,7 @@ body {
   gap: 20px;
   flex-wrap: wrap;
   justify-content: center;
-  margin-bottom: 80px; /* Отступ снизу */
+  margin-bottom: 40px; /* <-- УМЕНЬШИТЕ с 80px до 40px (или 20px) */
 }
 
 .btn {
@@ -198,13 +198,14 @@ body {
 
   .main-content {
     margin-top: 0;
+    padding-bottom: 40px; /* <-- ДОБАВЬТЕ: отступ снизу для текста и кнопок */
   }
 
   .buttons-container {
     flex-direction: column;
     width: 100%;
     max-width: 300px;
-    margin-bottom: 40px;
+    margin-bottom: 0; /* <-- УБЕРИТЕ отступ здесь, так как он уже есть у main-content */
   }
 
   .btn {
