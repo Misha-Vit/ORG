@@ -15,14 +15,17 @@ body {
 /* --- ГЛАВНЫЙ ЭКРАН (HERO) --- */
 .hero {
   position: relative;
-  height: 100vh; /* Высота на весь экран */
+  /* height: 100vh;  <-- УДАЛИТЕ ЭТУ СТРОКУ */
+  min-height: 100vh; /* <-- ДОБАВЬТЕ ЭТУ СТРОКУ (блок будет минимум на весь экран, но может расти) */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  padding-bottom: 50px; /* <-- ДОБАВЬТЕ отступ снизу для запаса */
 
   /* ФОНОВОЕ ИЗОБРАЖЕНИЕ */
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url("./img/ВВv.jpg");
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+    url("./img/ВВv.jpg");
   background-size: cover;
   background-position: center;
 }
