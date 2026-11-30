@@ -15,11 +15,10 @@ body {
 /* --- ГЛАВНЫЙ ЭКРАН (HERO) --- */
 .hero {
   position: relative;
-  min-height: 100vh; /* ИСПРАВЛЕНО: было height: 100vh (блок теперь может растягиваться) */
+  height: 100vh; /* Высота на весь экран */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding-bottom: 50px; /* ИСПРАВЛЕНО: добавлен отступ снизу, чтобы кнопки не прилипали к краю */
 
   /* ФОНОВОЕ ИЗОБРАЖЕНИЕ */
   background-image:
@@ -116,7 +115,7 @@ body {
   gap: 20px;
   flex-wrap: wrap;
   justify-content: center;
-  margin-bottom: 40px; /* ИСПРАВЛЕНО: уменьшено с 80px, так как отступ уже есть в .hero */
+  margin-bottom: 80px; /* Отступ снизу */
 }
 
 .btn {
@@ -197,14 +196,13 @@ body {
 
   .main-content {
     margin-top: 0;
-    padding-bottom: 40px; /* ИСПРАВЛЕНО: добавлен отступ снизу для мобильных */
   }
 
   .buttons-container {
     flex-direction: column;
     width: 100%;
     max-width: 300px;
-    margin-bottom: 0; /* ИСПРАВЛЕНО: убран лишний отступ, так как он есть у main-content */
+    margin-bottom: 40px;
   }
 
   .btn {
