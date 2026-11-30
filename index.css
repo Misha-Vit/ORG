@@ -15,12 +15,11 @@ body {
 /* --- ГЛАВНЫЙ ЭКРАН (HERO) --- */
 .hero {
   position: relative;
-  /* height: 100vh;  <-- УДАЛИТЕ ЭТУ СТРОКУ */
-  min-height: 100vh; /* <-- ДОБАВЬТЕ ЭТУ СТРОКУ (блок будет минимум на весь экран, но может расти) */
+  min-height: 100vh; /* ИСПРАВЛЕНО: было height: 100vh (блок теперь может растягиваться) */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding-bottom: 50px; /* <-- ДОБАВЬТЕ отступ снизу для запаса */
+  padding-bottom: 50px; /* ИСПРАВЛЕНО: добавлен отступ снизу, чтобы кнопки не прилипали к краю */
 
   /* ФОНОВОЕ ИЗОБРАЖЕНИЕ */
   background-image:
@@ -117,7 +116,7 @@ body {
   gap: 20px;
   flex-wrap: wrap;
   justify-content: center;
-  margin-bottom: 40px; /* <-- УМЕНЬШИТЕ с 80px до 40px (или 20px) */
+  margin-bottom: 40px; /* ИСПРАВЛЕНО: уменьшено с 80px, так как отступ уже есть в .hero */
 }
 
 .btn {
@@ -198,14 +197,14 @@ body {
 
   .main-content {
     margin-top: 0;
-    padding-bottom: 40px; /* <-- ДОБАВЬТЕ: отступ снизу для текста и кнопок */
+    padding-bottom: 40px; /* ИСПРАВЛЕНО: добавлен отступ снизу для мобильных */
   }
 
   .buttons-container {
     flex-direction: column;
     width: 100%;
     max-width: 300px;
-    margin-bottom: 0; /* <-- УБЕРИТЕ отступ здесь, так как он уже есть у main-content */
+    margin-bottom: 0; /* ИСПРАВЛЕНО: убран лишний отступ, так как он есть у main-content */
   }
 
   .btn {
